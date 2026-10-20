@@ -20,7 +20,7 @@ Précise dans ton message :
 
 ## Compte et données
 
-- La suppression de ton compte se fait directement dans l'app : réglages → Compte & sauvegarde → Supprimer le compte.
+- La suppression de ton compte se fait directement dans l'app : Réglages/Paramètres → Compte & sauvegarde → Supprimer le compte.
 - [Politique de confidentialité](./privacy)
 - [Conditions d'utilisation](./terms)
 

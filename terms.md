@@ -4,7 +4,7 @@ title: Conditions d'utilisation
 
 # Conditions d'utilisation
 
-Dernière mise à jour : 24 septembre 2026
+Dernière mise à jour : 20 octobre 2026
 
 Spyke est une application de suivi d'entraînement éditée par Vincent Duong (éditeur indépendant), joignable à spyke.training@gmail.com. En créant un compte ou en utilisant Spyke, tu acceptes les présentes conditions.
 
@@ -29,8 +29,9 @@ Spyke te permet de suivre tes entraînements (musculation, haltérophilie, cardi
 
 - La sauvegarde en ligne est fournie « en l'état », comme un filet de sécurité complémentaire : tes données restent d'abord stockées localement sur ton appareil.
 - L'éditeur met en œuvre des moyens raisonnables pour préserver tes sauvegardes, mais ne garantit pas une disponibilité ininterrompue du service ni l'absence de perte. En cas d'incident, la responsabilité de l'éditeur est limitée dans les conditions prévues à la section « Responsabilité ».
-- Tes photos ne sont pas incluses dans la sauvegarde en ligne. Tes vidéos ne le sont que par la sauvegarde cloud des vidéos, quand elle est active : les vidéos de tes records, et les autres vidéos ou clips que tu envoies avec le bouton cloud (voir la Politique de confidentialité). Pour conserver le reste, pense à sauvegarder ton téléphone.
-- La suppression de ton compte entraîne la suppression définitive de tes sauvegardes en ligne, copies de tes vidéos comprises.
+- Tes photos ne sont pas incluses dans la sauvegarde en ligne. Tes vidéos ne le sont que par la sauvegarde cloud des vidéos, quand elle est active : les vidéos de tes records, et les autres vidéos ou clips que tu gardes dans le cloud, au tri des vidéos ou avec le bouton cloud, dans la limite de 100 Go (voir la Politique de confidentialité). Pour conserver le reste, pense à sauvegarder ton téléphone.
+- Une vidéo gardée dans le cloud quitte ton téléphone une fois envoyée, au plus tôt à la fin du délai de tri que tu choisis (7 jours par défaut), ou tout de suite si tu la supprimes du téléphone seulement. Elle n'existe alors plus qu'en ligne, sauf si tu choisis de la garder sur le téléphone.
+- La suppression de ton compte entraîne la suppression définitive de tes sauvegardes en ligne, copies de tes vidéos comprises : les vidéos qui ne sont plus que dans le cloud sont alors perdues.
 
 ## Usage acceptable
 
@@ -46,7 +47,7 @@ Dans la mesure permise par la loi, l'éditeur ne saurait être tenu responsable 
 
 ## Résiliation
 
-- Tu peux cesser d'utiliser Spyke et supprimer ton compte à tout moment, directement dans l'application (Réglages → Compte & sauvegarde → Supprimer le compte).
+- Tu peux cesser d'utiliser Spyke et supprimer ton compte à tout moment, directement dans l'application (Réglages/Paramètres → Compte & sauvegarde → Supprimer le compte).
 - L'éditeur peut suspendre ou résilier un compte en cas de violation manifeste des présentes conditions, avec un préavis raisonnable sauf urgence.
 
 ## Modifications

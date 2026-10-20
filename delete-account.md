@@ -11,7 +11,7 @@ Spyke est une application de suivi d'entraînement éditée par Vincent Duong (�
 C'est la voie la plus rapide : le compte et les données hébergées par Spyke sont supprimés sans attendre le traitement des prestataires externes.
 
 1. Ouvre Spyke.
-2. Va dans l'onglet Réglages.
+2. Ouvre les réglages de l'app : la roue en haut à droite de l'onglet Profil, ou l'onglet Réglages/Paramètres dans les versions antérieures.
 3. Touche Compte & sauvegarde.
 4. Touche Supprimer le compte, puis confirme.
 
@@ -33,7 +33,7 @@ Les données supprimées définitivement ne peuvent pas être restaurées. L'eff
 
 ## Effacer uniquement la mesure d'utilisation
 
-Tu peux retirer ton accord dans Réglages → Application → Améliorer Spyke pour arrêter les nouvelles mesures. Pour effacer les événements déjà reçus sans supprimer ton compte, écris à [spyke.training@gmail.com](mailto:spyke.training@gmail.com) avec « Effacement PostHog » en objet. Après vérification de ton identité, nous demandons leur effacement et conservons un marqueur empêchant une réactivation involontaire de la collecte.
+Tu peux retirer ton accord dans Réglages/Paramètres → Application → Améliorer Spyke pour arrêter les nouvelles mesures. Pour effacer les événements déjà reçus sans supprimer ton compte, écris à [spyke.training@gmail.com](mailto:spyke.training@gmail.com) avec « Effacement PostHog » en objet. Après vérification de ton identité, nous demandons leur effacement et conservons un marqueur empêchant une réactivation involontaire de la collecte.
 
 ## Ce qui reste sur ton appareil
 

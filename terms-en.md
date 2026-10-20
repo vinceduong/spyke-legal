@@ -4,7 +4,7 @@ title: Terms of Use
 
 # Terms of Use
 
-Last updated: September 24, 2026
+Last updated: October 19, 2026
 
 Spyke is a workout tracking app published by Vincent Duong (independent developer), reachable at spyke.training@gmail.com. By creating an account or using Spyke, you agree to these terms.
 
@@ -29,8 +29,9 @@ Spyke lets you track your workouts (strength training, weightlifting, cardio), f
 
 - The online backup is provided "as is", as a complementary safety net: your data remains stored locally on your device first.
 - The publisher takes reasonable measures to preserve your backups but does not guarantee uninterrupted availability of the service or the absence of loss. In case of incident, the publisher's liability is limited as described in the "Liability" section.
-- Photos are not included in the online backup. Videos are included only through the cloud video backup, when it is active: the videos of your records, and the other videos or clips you upload with the cloud button (see the Privacy Policy). To keep the rest, remember to back up your phone.
-- Deleting your account permanently deletes your online backups, including the copies of your videos.
+- Photos are not included in the online backup. Videos are included only through the cloud video backup, when it is active: the videos of your records, and the other videos or clips you keep in the cloud, when sorting your videos or with the cloud button, up to 100 GB (see the Privacy Policy). To keep the rest, remember to back up your phone.
+- A video kept in the cloud leaves your phone once uploaded, at the earliest when the sorting delay you choose ends (7 days by default), or right away if you delete it from your phone only. It then exists only online, unless you choose to keep it on your phone.
+- Deleting your account permanently deletes your online backups, including the copies of your videos: videos that only exist in the cloud are then lost.
 
 ## Acceptable use
 

@@ -11,7 +11,7 @@ Spyke is a workout tracking app published by Vincent Duong (independent develope
 This is the fastest route: the account and data hosted by Spyke are deleted without waiting for external providers to finish processing.
 
 1. Open Spyke.
-2. Go to the Settings tab.
+2. Open the app settings: the gear at the top right of the Profile tab, or the Settings tab in earlier versions.
 3. Tap Account & backup.
 4. Tap Delete account, then confirm.
 
@@ -33,7 +33,7 @@ Permanently deleted data cannot be restored. PostHog erasure is asynchronous: th
 
 ## Erase usage analytics only
 
-You can withdraw consent in Settings → Application → Improve Spyke to stop new measurements. To erase events already received without deleting your account, email [spyke.training@gmail.com](mailto:spyke.training@gmail.com) with "PostHog erasure" as the subject. After verifying your identity, we request erasure and keep a marker preventing collection from being reactivated unintentionally.
+You can withdraw consent in Settings → App → Improve Spyke to stop new measurements. To erase events already received without deleting your account, email [spyke.training@gmail.com](mailto:spyke.training@gmail.com) with "PostHog erasure" as the subject. After verifying your identity, we request erasure and keep a marker preventing collection from being reactivated unintentionally.
 
 ## What stays on your device
 
