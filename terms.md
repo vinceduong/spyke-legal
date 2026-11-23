@@ -4,7 +4,7 @@ title: Conditions d'utilisation
 
 # Conditions d'utilisation
 
-Dernière mise à jour : 20 octobre 2026
+Dernière mise à jour : 19 novembre 2026
 
 Spyke est une application de suivi d'entraînement éditée par Vincent Duong (éditeur indépendant), joignable à spyke.training@gmail.com. En créant un compte ou en utilisant Spyke, tu acceptes les présentes conditions.
 
@@ -22,8 +22,12 @@ Spyke te permet de suivre tes entraînements (musculation, haltérophilie, cardi
 ## Tes données et contenus
 
 - Tes données d'entraînement, notes, photos et vidéos t'appartiennent.
-- Tu accordes à l'éditeur la seule autorisation technique nécessaire pour opérer le service : stocker et restituer ta sauvegarde en ligne. Tes données ne sont ni exploitées ni revendues (voir la Politique de confidentialité).
+- Tu accordes à l'éditeur la seule autorisation technique nécessaire pour opérer le service : stocker et restituer ta sauvegarde en ligne et traiter le contenu que tu envoies au support. Tes données ne sont pas revendues (voir la Politique de confidentialité).
 - L'application elle-même, sa marque, son interface et ses contenus (illustrations d'exercices, fiches techniques, voix du coach) restent la propriété de l'éditeur. Tu n'acquiers qu'un droit d'utilisation personnel et non exclusif de l'application.
+
+## Écrire à l'équipe
+
+Tu peux écrire à l'équipe depuis l'app, joindre les photos et vidéos que tu choisis et répondre à des questionnaires. L'équipe traite ces contenus pour comprendre ta demande, te répondre et améliorer Spyke. La Politique de confidentialité décrit ce traitement, y compris l'intervention de l'assistant d'intelligence artificielle.
 
 ## Sauvegarde en ligne
 

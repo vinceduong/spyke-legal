@@ -4,7 +4,7 @@ title: Terms of Use
 
 # Terms of Use
 
-Last updated: October 19, 2026
+Last updated: November 19, 2026
 
 Spyke is a workout tracking app published by Vincent Duong (independent developer), reachable at spyke.training@gmail.com. By creating an account or using Spyke, you agree to these terms.
 
@@ -22,8 +22,12 @@ Spyke lets you track your workouts (strength training, weightlifting, cardio), f
 ## Your data and content
 
 - Your training data, notes, photos and videos belong to you.
-- You grant the publisher only the technical permission needed to operate the service: storing and restoring your online backup. Your data is neither exploited nor sold (see the Privacy Policy).
+- You grant the publisher only the technical permission needed to operate the service: storing and restoring your online backup and processing the content you send to support. Your data is not sold (see the Privacy Policy).
 - The app itself, its brand, interface and content (exercise illustrations, technique guides, coach voice) remain the property of the publisher. You only acquire a personal, non-exclusive right to use the app.
+
+## Contacting the team
+
+You can write to the team in the app, attach photos and videos of your choice and answer questionnaires. The team processes this content to understand your request, respond to you and improve Spyke. The Privacy Policy describes this processing, including how the team uses an artificial intelligence assistant.
 
 ## Online backup
 
