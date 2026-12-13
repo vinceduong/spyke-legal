@@ -4,7 +4,7 @@ title: Politique de confidentialité
 
 # Politique de confidentialité
 
-Dernière mise à jour : 12 décembre 2026
+Dernière mise à jour : 13 décembre 2026
 
 Spyke est une application de suivi d'entraînement éditée par Vincent Duong (éditeur indépendant). Cette politique décrit quelles données sont collectées quand tu utilises Spyke, pourquoi, et quels sont tes droits. Pour toute question : spyke.training@gmail.com.
 
@@ -49,7 +49,7 @@ Quand l'application rencontre une erreur (plantage, erreur d'affichage ou échec
 
 ## Écrire à l'équipe et répondre aux questionnaires
 
-Quand tu écris à l'équipe depuis l'app, tes messages, les photos et vidéos que tu choisis de joindre, ainsi que la version de l'app, la langue, le modèle et le système de ton téléphone sont associés à ton compte. L'équipe utilise ces informations pour te répondre et améliorer Spyke. Pour comprendre ta demande, elle peut aussi consulter le contexte de ton compte, comme ton abonnement, l'état de ta sauvegarde et l'espace utilisé par tes vidéos dans le cloud.
+Quand tu écris à l'équipe depuis l'app, tes messages, les photos et vidéos que tu choisis de joindre, ainsi que la version de l'app, la langue, le modèle et le système de ton téléphone sont associés à ton compte. L'équipe utilise ces informations pour te répondre et améliorer Spyke. Pour comprendre ta demande, elle peut aussi consulter le contexte de ton compte, comme l'état de ta sauvegarde et l'espace utilisé par tes vidéos dans le cloud.
 
 Si tu fais partie des testeurs internes de Spyke, l'équipe peut aussi t'écrire en premier dans cette conversation, par exemple pour t'expliquer ce qui change dans une version de test.
 
@@ -73,7 +73,7 @@ L'équipe peut reprendre une analyse depuis l'historique local de Claude Code. L
 
 ## Mesure anonyme
 
-Spyke mesure l'usage de l'app sans te demander d'accord, une fois que tu peux accéder aux réglages. Cette mesure est inactive sur les écrans de connexion, d'abonnement et de configuration initiale. Nous utilisons uniquement des statistiques agrégées pour savoir ce qui sert et ce qui fonctionne mal. En France, cette mesure d'audience relève de l'exemption de consentement prévue par l'article 82 de la loi Informatique et Libertés. Le traitement repose sur notre intérêt légitime au sens du RGPD.
+Spyke mesure l'usage de l'app sans te demander d'accord, une fois que tu peux accéder aux réglages. Cette mesure est inactive sur les écrans de connexion et de configuration initiale. Nous utilisons uniquement des statistiques agrégées pour savoir ce qui sert et ce qui fonctionne mal. En France, cette mesure d'audience relève de l'exemption de consentement prévue par l'article 82 de la loi Informatique et Libertés. Le traitement repose sur notre intérêt légitime au sens du RGPD.
 
 Spyke crée un identifiant aléatoire sur ton appareil et limite sa durée de vie à 12 mois à compter de sa création. Si la mesure continue, Spyke en crée un nouveau. Cet identifiant est distinct de celui de ton compte et PostHog ne crée pas de profil à partir de lui. PostHog reçoit l'heure des actions, la version de l'app, le système (iOS ou Android) et des catégories d'usage, par exemple les écrans consultés, les séances commencées ou terminées, les programmes, la caméra, le tri des vidéos, les sauvegardes et les résultats des imports et exports. Pour l'analyse de barre, les données se limitent à des catégories comme la famille de mouvement, l'écran de départ, l'étape, le résultat, les codes de refus ou d'échec et des tranches de durée. Aucun identifiant de compte, de séance, de programme, de média ou de tentative, aucun modèle de téléphone, aucune caractéristique de la vidéo et aucune donnée de questionnaire ne sont envoyés dans ce flux.
 
@@ -121,8 +121,6 @@ Les données de compte, les sauvegardes, les copies en ligne de tes vidéos et l
 Supabase héberge aussi la conversation avec l'équipe, ses pièces jointes et traductions, les réponses aux questionnaires, le statut de testeur interne et les inscriptions aux notifications, dans la même région de Francfort.
 
 Anthropic reçoit les données transmises à Claude dans le cadre de l'offre grand public utilisée par l'équipe. Ces données peuvent être traitées aux États-Unis et dans d'autres pays hors de l'Espace économique européen.
-
-La gestion des abonnements s'appuie sur RevenueCat, qui agit également comme sous-traitant. Y sont traités ton identifiant de compte Spyke et l'état de ton abonnement (formule souscrite, dates de début et de fin, essai en cours, code promotionnel éventuel). Aucune donnée d'entraînement, aucune vidéo, aucune photo ni aucune donnée de bien-être ne lui est transmise. Ton moyen de paiement n'est jamais accessible : le paiement est traité uniquement par la boutique d'applications par laquelle tu t'abonnes.
 
 ## Durée de conservation
 

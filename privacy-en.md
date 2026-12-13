@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-Last updated: December 12, 2026
+Last updated: December 13, 2026
 
 Spyke is a workout tracking app published by Vincent Duong (independent developer). This policy describes what data is collected when you use Spyke, why, and what your rights are. Questions: spyke.training@gmail.com.
 
@@ -49,7 +49,7 @@ When the app runs into an error (crash, display error or failed operation):
 
 ## Writing to the team and answering questionnaires
 
-When you write to the team in the app, we link your messages, the photos and videos you choose to attach, the app version, the language, and your phone's model and operating system to your account. The team uses this information to respond to you and improve Spyke. To understand your request, it may also look at account information such as your subscription, your backup status and the amount of cloud storage used by your videos.
+When you write to the team in the app, we link your messages, the photos and videos you choose to attach, the app version, the language, and your phone's model and operating system to your account. The team uses this information to respond to you and improve Spyke. To understand your request, it may also look at account information such as your backup status and the amount of cloud storage used by your videos.
 
 If you are one of Spyke's internal testers, the team may also message you first in this conversation, for example to explain what has changed in a test version.
 
@@ -73,7 +73,7 @@ The team can resume an analysis from the local Claude Code history. Temporary do
 
 ## Anonymous measurement
 
-Spyke measures app use without asking for consent once you can access Settings. Anonymous measurement is off on the sign-in, subscription and initial setup screens. We only use aggregate statistics to see what is useful and what is going wrong. In France, this audience measurement falls under the consent exemption in Article 82 of the French Data Protection Act (Loi Informatique et Libertés). We process the data on the basis of our legitimate interest under the GDPR.
+Spyke measures app use without asking for consent once you can access Settings. Anonymous measurement is off on the sign-in and initial setup screens. We only use aggregate statistics to see what is useful and what is going wrong. In France, this audience measurement falls under the consent exemption in Article 82 of the French Data Protection Act (Loi Informatique et Libertés). We process the data on the basis of our legitimate interest under the GDPR.
 
 Spyke creates a random identifier on your device and limits its lifetime to 12 months from creation. If measurement continues, Spyke creates a new one. This identifier is separate from your account ID, and PostHog does not create a profile from it. PostHog receives the time of each action, the app version, the operating system (iOS or Android) and usage categories, such as screens viewed, workouts started or completed, programs, camera use, video sorting, backups and import and export outcomes. Bar analysis data is limited to categories such as movement family, entry screen, stage, outcome, refusal or failure codes, and duration ranges. This stream sends no account, workout, program, media or attempt identifiers, phone model, video characteristics or questionnaire data.
 
@@ -121,8 +121,6 @@ Account data, backups, the online copies of your videos, and the error reports s
 Supabase also hosts your conversation with the team, its attachments and translations, questionnaire answers, internal tester status and notification registrations in the same Frankfurt region.
 
 Anthropic receives the data sent to Claude under the consumer plan used by the team. This data may be processed in the United States and other countries outside the European Economic Area.
-
-Subscription management relies on RevenueCat, which also acts as a processor. It processes your Spyke account identifier and your subscription status (plan, start and end dates, ongoing trial, promotional code if any). No workout data, no video, no photo and no wellness data is sent to it. Your payment method is never accessible: payment is handled solely by the app store you subscribe through.
 
 ## Data retention
 
