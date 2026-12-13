@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-Last updated: November 21, 2026
+Last updated: December 12, 2026
 
 Spyke is a workout tracking app published by Vincent Duong (independent developer). This policy describes what data is collected when you use Spyke, why, and what your rights are. Questions: spyke.training@gmail.com.
 
@@ -12,7 +12,7 @@ Spyke is a workout tracking app published by Vincent Duong (independent develope
 
 - Spyke is local-first: your training history, programs, photos and videos are stored on your phone. Your training videos can also be backed up online, and those you keep in the cloud then leave your phone (see below).
 - An account is required to back up your progress online and restore it on another phone.
-- No ads or selling of data. Optional usage analytics is offered to adults and stays off until you accept.
+- No ads or selling of data. Spyke measures usage anonymously by default. You can turn it off in Settings. Account-linked measurement helps us with bugs you report. It is only for people aged 18 or older who consent.
 - When the app runs into an error, a technical report is sent to help us fix it (details below).
 - You can write to the team, attach photos or videos and answer questionnaires. The team uses Claude, an AI assistant, to read, translate and understand your messages.
 - You can delete your account and your online backup at any time, directly in the app.
@@ -27,7 +27,7 @@ When you create your account, depending on the sign-in service you choose:
 
 When your online backup runs:
 
-- The content of your Spyke database: training history, programs, notes, cardio data, and profile (sex and body weight, used to personalize the app).
+- The content of your Spyke database: training history, programs, notes, cardio data, and profile (sex and body weight, used to personalize the app). This database also contains your bar analysis results, whether that means a results sheet or a refusal. Spyke stores them in your phone's database and removes them from that database when you delete the associated video from the app. This database also contains technical information about your videos, such as version IDs, file references, and timestamps (video track start, cuts, and retained segments).
 - Your app preferences (language, units, voice coach settings, video and storage preferences).
 - Technical metadata: a random identifier tied to the installation (used to coordinate backups across your devices), your device's name as provided by the system (shown if your account is used on another device), the app version and the backup size.
 
@@ -68,25 +68,38 @@ The team can resume an analysis from the local Claude Code history. Temporary do
 - Your session photos stay on your phone unless you choose to attach them to a message to the team. The database backup contains their file names.
 - Your edited clips are backed up to the cloud only if you keep them there (when sorting your videos or with the cloud button). They are never uploaded automatically. You can also choose to attach them to a message to the team.
 - Your training videos are uploaded as part of the cloud backup described above or if you choose to attach them to a message to the team. You can remove a cloud copy file by file or turn off backup in Settings → Videos. Copies already in the cloud stay there until you remove them or delete your account.
+- When you start a bar analysis, Spyke runs it on your phone without sending the video or any frames extracted from it. If the video is only in the cloud, Spyke first downloads it to your phone through the cloud backup service described above.
 - Spyke embeds no advertising SDK and sets no cookies.
 
-## Optional usage analytics
+## Anonymous measurement
 
-When you open the app, after sign-in and before the profile steps for a new account, we ask you to accept or decline usage analytics with PostHog if you have not yet answered on this device. Accepting means declaring that you are at least 18 and explicitly consenting to this measurement. Your choice is saved and remains editable in Settings → App → Improve Spyke. All features remain available without accepting. PostHog collection only starts after your choice has been recorded on our server.
+Spyke measures app use without asking for consent once you can access Settings. Anonymous measurement is off on the sign-in, subscription and initial setup screens. We only use aggregate statistics to see what is useful and what is going wrong. In France, this audience measurement falls under the consent exemption in Article 82 of the French Data Protection Act (Loi Informatique et Libertés). We process the data on the basis of our legitimate interest under the GDPR.
+
+Spyke creates a random identifier on your device and limits its lifetime to 12 months from creation. If measurement continues, Spyke creates a new one. This identifier is separate from your account ID, and PostHog does not create a profile from it. PostHog receives the time of each action, the app version, the operating system (iOS or Android) and usage categories, such as screens viewed, workouts started or completed, programs, camera use, video sorting, backups and import and export outcomes. Bar analysis data is limited to categories such as movement family, entry screen, stage, outcome, refusal or failure codes, and duration ranges. This stream sends no account, workout, program, media or attempt identifiers, phone model, video characteristics or questionnaire data.
+
+You can object at any time in Settings → App → Anonymous measurement → Turn off anonymous measurement. This stops anonymous measurement on your device, clears pending anonymous events and deletes the local identifier. Events already received follow the retention rules below. Your choice stays on this device.
+
+## Account-linked measurement with your consent
+
+With your consent, the team can see what happened when you report a bug. We also use this data to improve Spyke. We offer this choice when you open the app, after sign-in and, for a new account, before profile setup. If you declined the old prompt, the new one appears once on this device. If you accepted, we keep your consent. To accept, you declare that you are at least 18 and give your explicit consent. You can use every feature without accepting.
+
+Account-linked measurement starts after our server confirms your consent. It takes over from anonymous measurement regardless of your choice for that setting, without linking any anonymous events already received to your account. The two types of measurement never run at the same time on your device.
 
 Events measure app and screen-category openings, onboarding steps after consent, workout starts, resumptions and endings, program creation and changes, use of Journey, exercise-detail tabs and the coach, editor entries, video or photo saves and imports, clip and recap export outcomes, opening the share sheet and saving to your photo library, backup and restore outcomes, video sorting and openings from notifications. During onboarding, we measure the response to the notification permission request, whether you save a performance with or without a video (without collecting its values), and whether you finish or skip the tab tour. They also measure successful cloud downloads and requests to play cloud media, pin media or remove it from your phone. A playback or removal request does not guarantee completion. Events include technical workout, video, program or attempt identifiers, screen, action, media and outcome categories, whether the coach is enabled, and a few counts. Events are linked to your Spyke account identifier, action time, app version and operating system (iOS or Android). They are not anonymous. Even without performance details, workout events may reveal information about your physical activity.
 
-If you have accepted usage analytics, delivering a questionnaire triggers the sending of its identifier to PostHog, even if you do not answer it. If you answer, PostHog also receives the selected choices and an indication of whether free text was added. PostHog does not receive any message content or free text from questionnaires.
+If you have consented to account-linked measurement, Spyke tells PostHog when disc selection opens and how it ends, and when bar analysis starts and how it ends. It sends the phone model, movement family, entry screen and whether the video already had a saved result or refusal. For disc selection, it also sends the stage reached, time spent, number of discs suggested on the last image, whether the chosen disc was suggested or added, and counts of image changes and taps that found no disc. It also sends any refusal, failure or unavailability codes, the level of the result shown, the percentage difference between the disc scale and the scale derived from gravity, computation time, whether computation paused, and the video's duration, frame rate and height in pixels. These events contain no video, video identifier or path, exercise name, load, error message, bar speed, force, power, bar height or repetition count.
 
-We do not send names, email addresses, body weight, lifted weight, repetitions, exercise names, notes, media, file paths or raw error messages to PostHog. Screen recording, automatic interaction capture, IP geolocation, advertising and cross-app tracking are disabled. Your IP address is still necessary for network transport and may appear in the provider's technical logs, even though we do not retain it as an event property.
+If you have consented to account-linked measurement, delivering a questionnaire triggers the sending of its identifier to PostHog, even if you do not answer it. If you answer, PostHog also receives the selected choices and an indication of whether free text was added. PostHog does not receive any message content or free text from questionnaires.
 
-Consent applies to this device and is not restored from a backup. Withdrawal immediately stops collection on this device, clears pending events and is sent to our server as soon as possible. Other devices check this state at their next launch or foreground return with connectivity. Withdrawal stops new collection but does not automatically erase events already received. You can request erasure at spyke.training@gmail.com or delete your account.
+Your consent is saved per account on this device and does not come back with a backup. You can withdraw it in Settings → App → Help with bugs → Withdraw my consent. Withdrawal immediately stops account-linked measurement on this device, clears its pending events and is sent to our server as soon as possible. Your other devices check your consent online when the app starts, returns to the foreground or gets back online. After withdrawal, sign-out or a change of account, anonymous measurement uses a new identifier if it resumes. Withdrawal does not erase events already received.
 
-PostHog processes these events on our behalf through its Cloud Europe service to understand usage and improve Spyke's reliability. Processing relies on your consent, including for information about physical activity revealed by these events. PostHog and its subprocessors may operate outside your country, including in the United States; applicable transfers must be covered by contractual safeguards, including standard contractual clauses where required.
+When you write to us from the app and have consented to account-linked measurement, the team can view your last 30 days of account-linked activity to understand your request (completed workouts, videos filmed, clips exported, last app opening and app version). The team can see this for one person at a time in the support tool, with no list or export. A request to erase your PostHog data blocks this access. Your choice stays the same and this access triggers no additional collection.
 
-The publisher consults aggregated reports about activity, retention, feature use and operational reliability, including through the official PostHog connector for its analytics assistant. These reports cover only people who accepted analytics; they do not represent all app downloads.
+## PostHog rules for both types of measurement
 
-When you write to us in the app and have accepted usage analytics, the team may also look at your activity over the past 30 days (completed workouts, recorded videos, exported clips, last app open, app version) to understand your request: one person at a time, in the support tool, with no list or export. This does not change your choice or authorize any additional collection.
+No names, email addresses, weights, loads, reps, exercise names, notes, media, file paths or error messages are sent to PostHog. For both types of measurement, we disable screen recordings, automatic interaction capture, IP-based geolocation, advertising and cross-app tracking. Your IP address is used to establish the network connection. PostHog does not keep it in measurement data. It may appear temporarily in PostHog's technical logs.
+
+PostHog processes both types of events on our behalf on its Cloud Europe plan. PostHog and its subprocessors may have operations outside your country, including in the United States. Applicable transfers must be covered by contractual safeguards, including standard contractual clauses where required. We view aggregate reports about activity, retention, feature use and reliability, including through the official PostHog connector for our analysis assistant. Those reports cover the activity we measure.
 
 ## Why we process this data
 
@@ -94,11 +107,12 @@ When you write to us in the app and have accepted usage analytics, the team may 
 - Including your wellness data (body weight, training history) in the backup relies on your consent.
 - Backing up your videos online (your records and the videos you choose): this processing is necessary to provide the backup service you use (performance of a contract). You can turn it off at any time in Settings → Videos.
 - Detecting and fixing app errors through technical reports: this processing relies on our legitimate interest in providing you with an app that works.
-- Understanding feature use and measuring reliability with PostHog: this optional processing relies on your explicit consent, which you can withdraw without losing access to the app.
+- Measuring Spyke's use and reliability anonymously relies on our legitimate interest in operating and improving the app. You can object in Settings.
+- Helping with bugs and improving Spyke using events linked to your account relies on your explicit consent, including for information those events reveal about your physical activity. You can withdraw consent without losing access to the app.
 - Processing your messages and attachments to answer your support request is necessary to provide the service you request (performance of a contract).
 - Using support feedback and questionnaire answers to improve Spyke, and communicating with internal testers, relies on our legitimate interest in improving the app and its test versions. Answering questionnaires is optional.
 - We register your phone and send support reply notifications based on our legitimate interest in informing you of replies to your requests. Allowing notifications in your phone settings is a technical requirement to receive them.
-- Using Claude to translate and understand your messages relies on our legitimate interest in handling support requests in users' languages. Looking at PostHog activity in this context remains subject to your consent to usage analytics.
+- Using Claude to translate and understand your messages relies on our legitimate interest in handling support requests in users' languages. Looking at PostHog activity in this context remains subject to your consent to account-linked measurement.
 
 ## Hosting and recipients
 
@@ -118,9 +132,9 @@ Support messages, their translations and attachments, and questionnaire answers 
 
 Sentry reports are not linked to your Spyke account, so deleting your account does not automatically remove them. On the free plan, reports can be viewed for 30 days. To request deletion of an identifiable report before then, email spyke.training@gmail.com with the date and circumstances of the error.
 
-Events already received by PostHog are retained until erasure is requested or your account is deleted, subject to the retention rules applied by PostHog. Its free plan provides a one-year query window; that window and its application to the project do not guarantee automatic physical deletion after 12 months. We therefore do not promise this as a maximum storage duration. Withdrawing consent stops new measurements; to erase events already received, contact us or delete your account.
+On PostHog's free plan, events from both types of measurement expire after 1 year. PostHog then deletes them in batches without guaranteeing a deletion date. PostHog profiles for account-linked measurement are kept until deleted. To request erasure of PostHog data linked to your account, write to spyke.training@gmail.com or delete your account. An erasure request or account deletion does not affect anonymous events, which are separate from your account. They expire under the same rule.
 
-Consent receipts are kept while your account exists. Account deletion also schedules PostHog erasure: this runs asynchronously and retries after outages without blocking account deletion. Only identifiers needed to process and verify this request remain in a tracking queue until processing finishes, then for up to 90 days when the account has been deleted. For an erasure request without account deletion, a marker is retained while the account exists to prevent collection from being reactivated unintentionally.
+Consent receipts are kept while your account exists. Deleting your account also triggers erasure of account-linked PostHog data. This runs in the background and retries after outages. Only the references needed to process and verify the erasure stay in a tracking queue. After your account is deleted, a daily cleanup removes the request from the queue once its erasure has been verified for more than 90 days. If you request erasure without deleting your account, a marker stays while your account exists to prevent account-linked collection from restarting by accident.
 
 ## Your rights
 
@@ -133,7 +147,7 @@ Under the GDPR, you have the right to access, rectify, erase, port, restrict and
 
 ## Children
 
-Age and parental authorization requirements for creating an account depend on your country. France's age threshold of 15 is not a worldwide rule. PostHog usage analytics is restricted to people declaring they are at least 18; do not enable it if you are a minor. This choice does not restrict app features or replace the rules applicable to account creation.
+Age and parental authorization requirements for creating an account depend on your country. France's age threshold of 15 is not a worldwide rule. Only account-linked measurement is restricted to people who declare that they are at least 18. You can turn off anonymous measurement at any age. Your measurement choices do not change app features or the rules for creating an account.
 
 ## Changes
 

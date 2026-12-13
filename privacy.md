@@ -4,7 +4,7 @@ title: Politique de confidentialité
 
 # Politique de confidentialité
 
-Dernière mise à jour : 21 novembre 2026
+Dernière mise à jour : 12 décembre 2026
 
 Spyke est une application de suivi d'entraînement éditée par Vincent Duong (éditeur indépendant). Cette politique décrit quelles données sont collectées quand tu utilises Spyke, pourquoi, et quels sont tes droits. Pour toute question : spyke.training@gmail.com.
 
@@ -12,7 +12,7 @@ Spyke est une application de suivi d'entraînement éditée par Vincent Duong (�
 
 - Spyke fonctionne d'abord sur ton appareil : ton historique, tes programmes, tes photos et vidéos sont stockés localement sur ton téléphone. Tes vidéos d'entraînement peuvent aussi être sauvegardées en ligne, et celles que tu gardes dans le cloud quittent ensuite ton téléphone (voir plus bas).
 - Un compte est requis pour sauvegarder ta progression en ligne et la retrouver sur un autre téléphone.
-- Aucune publicité ni revente de données. Une mesure d'utilisation facultative est proposée aux adultes, désactivée tant que tu n'as pas accepté.
+- Aucune publicité ni revente de données. Spyke mesure l'usage de façon anonyme par défaut. Tu peux couper cette mesure dans les Réglages/Paramètres. La mesure liée à ton compte sert à t'aider en cas de bug. Elle est réservée aux personnes de 18 ans ou plus qui donnent leur accord.
 - Quand l'application rencontre une erreur, un rapport technique est envoyé pour nous aider à la corriger (détails plus bas).
 - Tu peux écrire à l'équipe, joindre des photos ou des vidéos et répondre à des questionnaires. L'équipe utilise Claude, un assistant d'IA, pour lire, traduire et comprendre tes messages.
 - Tu peux supprimer ton compte et ta sauvegarde en ligne à tout moment, directement dans l'application.
@@ -27,7 +27,7 @@ Quand tu crées ton compte, selon le service de connexion choisi :
 
 Quand ta sauvegarde en ligne est réalisée :
 
-- Le contenu de ta base de données Spyke : historique d'entraînement, programmes, notes, données cardio, et profil (sexe et poids de corps, utilisés pour personnaliser l'application).
+- Le contenu de ta base de données Spyke : historique d'entraînement, programmes, notes, données cardio, et profil (sexe et poids de corps, utilisés pour personnaliser l'application). Cette base contient aussi les résultats de tes analyses de barre, qu'il s'agisse d'une fiche ou d'un refus. Spyke les enregistre dans la base de ton téléphone et les supprime de cette base quand tu supprimes la vidéo associée de l'application. Cette base contient aussi des informations techniques sur tes vidéos, comme les identifiants de version, les références aux fichiers et des repères temporels (début de la piste vidéo, coupes, passages conservés).
 - Tes préférences d'application (langue, unités, réglages du coach vocal, préférences vidéo et stockage).
 - Des métadonnées techniques : un identifiant aléatoire propre à l'installation (pour coordonner les sauvegardes entre tes appareils), le nom de ton appareil tel que fourni par le système (affiché si ton compte est utilisé sur un autre appareil), la version de l'application et la taille de la sauvegarde.
 
@@ -68,25 +68,38 @@ L'équipe peut reprendre une analyse depuis l'historique local de Claude Code. L
 - Tes photos de séance restent sur ton téléphone, sauf si tu choisis de les joindre à un message à l'équipe. La sauvegarde de la base de données contient leurs noms de fichiers.
 - Tes clips montés ne sont sauvegardés dans le cloud que si tu les y gardes (au tri des vidéos ou avec le bouton cloud). Ils ne sont jamais envoyés automatiquement. Tu peux aussi choisir de les joindre à un message à l'équipe.
 - Tes vidéos d'entraînement sont envoyées dans le cadre de la sauvegarde cloud décrite plus haut ou si tu choisis de les joindre à un message à l'équipe. Tu peux retirer une copie cloud fichier par fichier ou désactiver la sauvegarde dans Réglages/Paramètres → Vidéos. Les copies déjà dans le cloud restent jusqu'à leur retrait ou à la suppression de ton compte.
+- Quand tu lances une analyse de barre, Spyke la réalise sur ton téléphone, sans envoyer la vidéo ni les images qui en sont extraites. Si la vidéo n'est plus que dans le cloud, Spyke la télécharge d'abord sur ton téléphone via le service de sauvegarde cloud décrit plus haut.
 - Spyke n'intègre aucun SDK publicitaire et ne dépose aucun cookie.
 
-## Mesure d'utilisation facultative
+## Mesure anonyme
 
-À l'ouverture de l'app, après la connexion et avant le profil pour un nouveau compte, nous te proposons d'accepter ou de refuser la mesure d'utilisation avec PostHog si tu n'as pas encore répondu sur cet appareil. Accepter signifie déclarer avoir au moins 18 ans et consentir explicitement à cette mesure. Ton choix est mémorisé et reste modifiable dans Réglages/Paramètres → Application → Améliorer Spyke. Tu peux utiliser toutes les fonctionnalités sans accepter. Aucun suivi PostHog ne démarre avant cet accord et son enregistrement sur notre serveur.
+Spyke mesure l'usage de l'app sans te demander d'accord, une fois que tu peux accéder aux réglages. Cette mesure est inactive sur les écrans de connexion, d'abonnement et de configuration initiale. Nous utilisons uniquement des statistiques agrégées pour savoir ce qui sert et ce qui fonctionne mal. En France, cette mesure d'audience relève de l'exemption de consentement prévue par l'article 82 de la loi Informatique et Libertés. Le traitement repose sur notre intérêt légitime au sens du RGPD.
+
+Spyke crée un identifiant aléatoire sur ton appareil et limite sa durée de vie à 12 mois à compter de sa création. Si la mesure continue, Spyke en crée un nouveau. Cet identifiant est distinct de celui de ton compte et PostHog ne crée pas de profil à partir de lui. PostHog reçoit l'heure des actions, la version de l'app, le système (iOS ou Android) et des catégories d'usage, par exemple les écrans consultés, les séances commencées ou terminées, les programmes, la caméra, le tri des vidéos, les sauvegardes et les résultats des imports et exports. Pour l'analyse de barre, les données se limitent à des catégories comme la famille de mouvement, l'écran de départ, l'étape, le résultat, les codes de refus ou d'échec et des tranches de durée. Aucun identifiant de compte, de séance, de programme, de média ou de tentative, aucun modèle de téléphone, aucune caractéristique de la vidéo et aucune donnée de questionnaire ne sont envoyés dans ce flux.
+
+Tu peux t'y opposer à tout moment dans Réglages/Paramètres → Application → Mesure anonyme → Couper la mesure anonyme. Cette action arrête la mesure anonyme sur ton appareil, vide les événements anonymes en attente et efface l'identifiant local. Les événements déjà reçus suivent la durée de conservation décrite plus bas. Ton choix reste sur cet appareil.
+
+## Mesure liée à ton compte avec ton accord
+
+Avec ton accord, l'équipe peut comprendre ce qui s'est passé quand tu signales un bug. Ces données servent aussi à améliorer Spyke. Nous te proposons ce choix à l'ouverture, après la connexion et, pour un nouveau compte, avant la configuration du profil. Si tu avais refusé l'ancienne proposition, le nouvel écran s'affiche une fois sur cet appareil. Si tu avais accepté, ton accord est conservé. Pour accepter, tu déclares avoir au moins 18 ans et donnes ton consentement explicite. Tu peux utiliser toutes les fonctionnalités sans accepter.
+
+La mesure liée à ton compte démarre après confirmation de ton accord par notre serveur. Elle prend le relais de la mesure anonyme quel que soit ton choix pour celle-ci, sans rattacher les événements anonymes déjà reçus à ton compte. Les deux mesures ne tournent jamais en même temps sur ton appareil.
 
 Les événements mesurent les ouvertures de l'app et des catégories d'écrans, les étapes de prise en main après accord, les débuts, reprises et fins de séances, les créations et modifications de programmes, l'utilisation du Parcours, des onglets de fiches d'exercice et du coach, les entrées dans l'éditeur, les enregistrements et imports de vidéos ou photos, les résultats des exports de clips et de récaps, l'ouverture du partage et l'enregistrement dans la photothèque, les résultats des sauvegardes et restaurations, le tri des vidéos et les ouvertures depuis une notification. Pendant cette prise en main, nous mesurons la réponse à la demande d'autorisation des notifications, l'enregistrement de performances avec ou sans vidéo (sans leurs valeurs), et la fin ou l'abandon de la visite des onglets. Ils mesurent aussi les téléchargements cloud réussis, les demandes de lecture cloud, d'épinglage ou de retrait du téléphone. Une demande de lecture ou de retrait ne garantit pas son aboutissement. Ces événements contiennent des identifiants techniques de séance, vidéo, programme ou tentative, des catégories d'écran, d'action, de média et de résultat, l'état activé ou désactivé du coach et quelques compteurs. Ils sont associés à ton identifiant de compte Spyke, à l'heure de l'action, à la version de l'app et au système iOS ou Android. Ils ne sont donc pas anonymes. Même sans détail de performance, les événements de séance peuvent renseigner sur ton activité physique.
 
-Si tu as accepté la mesure, la distribution d'un questionnaire déclenche l'envoi de son identifiant à PostHog, même si tu n'y réponds pas. Si tu réponds, PostHog reçoit aussi les choix cochés et l'indication de la présence d'un texte libre. PostHog ne reçoit aucun contenu de message ni texte libre de questionnaire.
+Si tu as accepté la mesure liée à ton compte, Spyke signale à PostHog l'ouverture et l'issue du choix du disque, puis le lancement et l'issue du calcul de l'analyse de barre. Ces événements indiquent le modèle du téléphone, la famille de mouvement, l'écran de départ, si la vidéo avait déjà une fiche ou un refus enregistré et, pour le choix du disque, l'étape atteinte, la durée, le nombre de disques proposés sur la dernière image, l'origine du disque choisi, le nombre de changements d'image et de touchers sans disque trouvé. Ces événements indiquent aussi les codes éventuels de refus, de panne ou d'indisponibilité, le niveau du résultat affiché, l'écart en pourcentage entre l'échelle du disque et celle donnée par la gravité, la durée du calcul, si le calcul a été mis en pause, ainsi que la durée, la cadence et la hauteur en pixels de la vidéo. Ces événements ne contiennent ni la vidéo, ni son identifiant ou son chemin, ni le nom de l'exercice, ni la charge, ni les messages d'erreur, ni les mesures de vitesse, de force, de puissance ou de hauteur de la barre, ni le nombre de répétitions.
 
-Aucun nom, e-mail, poids, charge, répétition, nom d'exercice, note, média, chemin de fichier ou message d'erreur n'est envoyé à PostHog. Nous désactivons l'enregistrement des écrans, la capture automatique des interactions, la géolocalisation par IP, la publicité et le suivi entre applications. L'adresse IP reste nécessaire au transport réseau et peut figurer dans les journaux techniques du prestataire, même si elle n'est pas conservée comme propriété de nos événements.
+Si tu as accepté la mesure liée à ton compte, la distribution d'un questionnaire déclenche l'envoi de son identifiant à PostHog, même si tu n'y réponds pas. Si tu réponds, PostHog reçoit aussi les choix cochés et l'indication de la présence d'un texte libre. PostHog ne reçoit aucun contenu de message ni texte libre de questionnaire.
 
-Le consentement est propre à cet appareil et n'est pas restauré depuis une sauvegarde. Son retrait prend effet immédiatement sur cet appareil, vide les événements en attente et est transmis au serveur dès que possible. Les autres appareils vérifient cet état à leur prochain démarrage ou retour au premier plan avec une connexion. Le retrait arrête les nouvelles mesures, mais n'efface pas automatiquement les événements déjà reçus. Tu peux demander leur effacement à spyke.training@gmail.com ou supprimer ton compte.
+Ton accord est mémorisé par compte sur cet appareil et ne revient pas avec une sauvegarde. Tu peux le retirer dans Réglages/Paramètres → Application → Aide en cas de bug → Retirer mon accord. Le retrait arrête aussitôt la mesure liée au compte sur cet appareil, vide ses événements en attente et est transmis au serveur dès que possible. Tes autres appareils vérifient ton accord en ligne au lancement, au retour au premier plan ou au retour de la connexion. Après un retrait, une déconnexion ou un changement de compte, si la mesure anonyme reprend, elle utilise un nouvel identifiant. Le retrait n'efface pas les événements déjà reçus.
 
-PostHog traite ces événements pour notre compte dans son offre Cloud Europe afin de comprendre l'utilisation et d'améliorer la fiabilité de Spyke. Le traitement repose sur ton consentement, y compris pour les informations relatives à ton activité physique révélées par ces événements. PostHog et ses sous-traitants peuvent avoir des opérations hors de ton pays, notamment aux États-Unis ; les transferts applicables doivent être encadrés par des garanties contractuelles, dont les clauses contractuelles types lorsque nécessaires.
+Quand tu nous écris depuis l'app et que tu as accepté la mesure liée à ton compte, l'équipe peut consulter ton activité liée au compte des 30 derniers jours pour comprendre ta demande (séances terminées, vidéos filmées, clips exportés, dernière ouverture, version de l'app). Elle y accède une personne à la fois dans l'outil de support, sans liste ni export. Une demande d'effacement de tes données PostHog bloque cette consultation. Ton choix reste le même et aucune collecte supplémentaire n'est déclenchée.
 
-L'éditeur consulte des rapports agrégés sur l'activité, la fidélisation, les fonctionnalités utilisées et la fiabilité des opérations, notamment au moyen du connecteur officiel PostHog pour son assistant d'analyse. Ces rapports portent uniquement sur les personnes ayant accepté la mesure ; ils ne représentent pas tous les téléchargements de l'app.
+## Règles PostHog pour les deux mesures
 
-Quand tu nous écris depuis l'app et que tu as accepté la mesure, l'équipe peut aussi consulter ton activité des 30 derniers jours (séances terminées, vidéos filmées, clips exportés, dernière ouverture, version de l'app) pour comprendre ta demande : une personne à la fois, dans l'outil de support, sans liste ni export. Cela ne modifie pas ton choix et n'autorise aucune collecte supplémentaire.
+Aucun nom, e-mail, poids, charge, répétition, nom d'exercice, note, média, chemin de fichier ou message d'erreur n'est envoyé à PostHog. Dans les deux cas, nous désactivons l'enregistrement des écrans, la capture automatique des interactions, la géolocalisation par IP, la publicité et le suivi entre applications. L'adresse IP sert à établir la connexion réseau. PostHog ne la conserve pas dans les données de mesure. Elle peut figurer temporairement dans les journaux techniques de PostHog.
+
+PostHog traite les deux types d'événements pour notre compte dans son offre Cloud Europe. PostHog et ses sous-traitants peuvent avoir des opérations hors de ton pays, notamment aux États-Unis. Les transferts applicables doivent être encadrés par des garanties contractuelles, dont les clauses contractuelles types lorsque nécessaires. L'éditeur consulte des rapports agrégés sur l'activité, la fidélisation, les fonctionnalités utilisées et la fiabilité des opérations, notamment via le connecteur officiel PostHog pour son assistant d'analyse. Ces rapports ne couvrent que l'activité mesurée.
 
 ## Pourquoi ces données sont traitées
 
@@ -94,11 +107,12 @@ Quand tu nous écris depuis l'app et que tu as accepté la mesure, l'équipe peu
 - L'inclusion de tes données de bien-être (poids de corps, historique d'entraînement) dans la sauvegarde repose sur ton consentement.
 - Sauvegarder tes vidéos en ligne (tes records et les vidéos que tu gardes) et te les rendre depuis le cloud : ce traitement est nécessaire au service de sauvegarde que tu utilises (exécution du contrat). Tu peux le désactiver à tout moment dans Réglages/Paramètres → Vidéos.
 - Détecter et corriger les erreurs de l'application grâce aux rapports techniques : ce traitement repose sur notre intérêt légitime à te fournir une application qui fonctionne.
-- Comprendre l'utilisation des fonctionnalités et mesurer la fiabilité avec PostHog : ce traitement facultatif repose sur ton consentement explicite, que tu peux retirer sans perdre l'accès à l'app.
+- Mesurer anonymement l'usage et la fiabilité de Spyke repose sur notre intérêt légitime à faire fonctionner et à améliorer l'app. Tu peux t'y opposer dans les réglages.
+- T'aider en cas de bug et améliorer Spyke à l'aide d'événements liés à ton compte repose sur ton consentement explicite, y compris pour les informations que ces événements révèlent sur ton activité physique. Tu peux retirer cet accord sans perdre l'accès à l'app.
 - Traiter tes messages et les pièces jointes pour répondre à ta demande de support est nécessaire à la fourniture du service demandé (exécution du contrat).
 - Utiliser les retours du support et les réponses aux questionnaires pour améliorer Spyke, et communiquer avec les testeurs internes, repose sur notre intérêt légitime à améliorer l'app et ses versions de test. Répondre à un questionnaire est facultatif.
 - Nous inscrivons ton téléphone et t'envoyons les notifications de réponse du support sur la base de notre intérêt légitime à t'informer des réponses à tes demandes. L'autorisation des notifications dans les réglages de ton téléphone est une condition technique pour les recevoir.
-- Traduire et comprendre tes messages avec Claude repose sur notre intérêt légitime à traiter les demandes de support dans la langue des utilisateurs. La consultation de l'activité issue de PostHog dans ce cadre reste soumise à ton accord pour la mesure d'utilisation.
+- Traduire et comprendre tes messages avec Claude repose sur notre intérêt légitime à traiter les demandes de support dans la langue des utilisateurs. La consultation de l'activité issue de PostHog dans ce cadre reste soumise à ton accord pour la mesure liée au compte.
 
 ## Hébergement et destinataires
 
@@ -118,9 +132,9 @@ Les messages du support, leurs traductions et pièces jointes et les réponses a
 
 Les rapports Sentry ne sont pas reliés à ton compte Spyke et ne sont donc pas effacés automatiquement avec lui. Dans l'offre gratuite, ils sont consultables pendant 30 jours. Pour demander l'effacement d'un rapport identifiable avant cette échéance, écris à spyke.training@gmail.com en indiquant la date et les circonstances de l'erreur.
 
-Les événements déjà reçus par PostHog sont conservés jusqu'à leur effacement à ta demande ou à la suppression de ton compte, sous réserve des règles de conservation appliquées par PostHog. Son offre gratuite prévoit une fenêtre de consultation d'un an ; cette fenêtre et son application au projet ne garantissent pas une suppression physique automatique après 12 mois. Nous ne promettons donc pas cette durée comme limite maximale de conservation. Le retrait de ton accord arrête les nouvelles mesures ; pour effacer celles déjà reçues, contacte-nous ou supprime ton compte.
+Dans l'offre gratuite de PostHog, les événements des deux mesures expirent au bout de 1 an. PostHog les supprime ensuite par lots, sans garantir une date de suppression. Les profils PostHog de la mesure liée au compte restent jusqu'à leur suppression. Pour demander l'effacement des données PostHog liées à ton compte, écris à spyke.training@gmail.com ou supprime ton compte. Une demande d'effacement ou la suppression de ton compte ne touche pas les événements anonymes, qui ne sont pas rattachés à ton compte. Ils expirent selon la même règle.
 
-Les reçus de consentement sont conservés tant que le compte existe. La suppression du compte déclenche aussi l'effacement PostHog : cette opération est asynchrone et reprise en cas de panne, sans bloquer la suppression du compte. Seuls les identifiants nécessaires au traitement et à la vérification de cette demande restent dans une file de suivi jusqu'à son traitement, puis pendant 90 jours au maximum lorsque le compte a été supprimé. Pour une demande d'effacement sans suppression du compte, un marqueur reste conservé tant que le compte existe afin d'empêcher une réactivation involontaire de la collecte.
+Les reçus de consentement sont conservés tant que ton compte existe. La suppression du compte déclenche aussi l'effacement des données PostHog liées au compte. L'opération se fait en arrière-plan et reprend en cas de panne. Seules les références nécessaires au traitement et à la vérification restent dans une file de suivi. Après suppression du compte, le nettoyage quotidien retire la demande de la file une fois son effacement vérifié depuis plus de 90 jours. Pour une demande d'effacement sans suppression du compte, un marqueur reste conservé tant que le compte existe afin d'empêcher une réactivation involontaire de la collecte liée au compte.
 
 ## Tes droits
 
@@ -133,7 +147,7 @@ Conformément au RGPD, tu disposes de droits d'accès, de rectification, d'effac
 
 ## Mineurs
 
-Les conditions d'âge et d'autorisation parentale pour créer un compte dépendent de ton pays. Le seuil français de 15 ans n'est pas une règle mondiale. La mesure d'utilisation PostHog est réservée aux personnes déclarant avoir au moins 18 ans ; ne l'active pas si tu es mineur. Ce choix ne limite pas les fonctionnalités de l'app et ne remplace pas les règles applicables à la création d'un compte.
+Les conditions d'âge et d'autorisation parentale pour créer un compte dépendent de ton pays. Le seuil français de 15 ans n'est pas une règle mondiale. Seule la mesure liée au compte est réservée aux personnes qui déclarent avoir au moins 18 ans. Tu peux couper la mesure anonyme à tout âge. Tes choix de mesure ne changent ni les fonctionnalités de l'app ni les règles de création d'un compte.
 
 ## Modifications
 
